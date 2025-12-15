@@ -1,7 +1,7 @@
 compile:
-	verilator --trace --binary src/*.v --top-module Computer
+	verilator --trace --binary src/*.v --top-module Computer  -Wno-WIDTHEXPAND
 run:
-	./obj_dir/Computer
+	./obj_dir/VComputer
 wave:
 	gtkwave wave.vcd
 
